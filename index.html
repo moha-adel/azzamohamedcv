@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | Azza Mohammed</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- لغة CSS: الديكور والتنسيق الرقمي الفاخر --- */
+        :root {
+            --primary-black: #050505;  /* أسود فخم لراحة العين */
+            --gold-leaf: #d4af37;      /* ذهبي ملكي للزخرفة */
+            --slate-gray: #1e293b;     /* رمادي صخري للأقسام */
+            --text-silver: #e2e8f0;
+        }
+
+        body {
+            background-color: var(--primary-black);
+            color: var(--text-silver);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 50px 20px;
+            /* زخرفة خلفية هندسية (Grid) تشبه مخططات الملاحة الجوية */
+            background-image: 
+                linear-gradient(var(--slate-gray) 1px, transparent 1px),
+                linear-gradient(90deg, var(--slate-gray) 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-opacity: 0.1;
+        }
+
+        /* حاوية التصميم (The Executive Frame) */
+        .main-container {
+            max-width: 1000px;
+            margin: auto;
+            border: 2px solid var(--gold-leaf);
+            background: rgba(15, 23, 42, 0.9);
+            padding: 50px;
+            position: relative;
+            box-shadow: 0 0 100px rgba(212, 175, 55, 0.15);
+        }
+
+        /* زخرفة برمجية صريحة للدكتور (Explicit HTML/CSS Tags) */
+        .main-container::before { 
+            content: "<DOCUMENT_TYPE_HTML> <CSS_STYLE_MASTER>"; 
+            position: absolute; top: 10px; left: 15px; 
+            color: var(--gold-leaf); font-family: monospace; font-size: 11px; opacity: 0.6; 
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 4px double var(--gold-leaf);
+            padding-bottom: 40px;
+            margin-bottom: 50px;
+        }
+
+        /* تعويض الصورة بأيقونة هندسية فخمة */
+        .profile-icon {
+            font-size: 80px;
+            color: var(--gold-leaf);
+            margin-bottom: 20px;
+            display: inline-block;
+            border: 3px solid var(--gold-leaf);
+            padding: 30px;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        h1 { font-size: 48px; color: var(--gold-leaf); margin: 10px 0; letter-spacing: 2px; }
+        .job-title { font-size: 20px; color: #888; text-transform: uppercase; }
+
+        /* بانر إعلاني هندسي (The Ad-Banner) */
+        .promo-banner {
+            background: var(--gold-leaf);
+            color: #000;
+            padding: 15px;
+            margin: 40px 0;
+            font-weight: bold;
+            text-align: center;
+            clip-path: polygon(2% 0, 98% 0, 100% 50%, 98% 100%, 2% 100%, 0 50%);
+            font-size: 18px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 30px;
+            border-right: 5px solid var(--gold-leaf);
+            position: relative;
+        }
+
+        h2 { color: var(--gold-leaf); font-size: 24px; border-bottom: 1px dashed #334155; padding-bottom: 10px; margin-bottom: 20px; }
+
+        .info-card {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 2px solid var(--gold-leaf);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #334155;
+            color: var(--gold-leaf);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <div class="profile-icon">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <h1>عزة محمد مصطفى</h1>
+            <div class="job-title">مستخلص جمركي | مطار القاهرة الدولي</div>
+            <div class="promo-banner">خبير في الشحن واللوجستيات الجوية - شركة شحنة</div>
+        </header>
+
+        <div class="content-grid">
+            <div>
+                <section>
+                    <h2><i class="fas fa-briefcase"></i> المسار المهني</h2>
+                    <p>• مستخلص جمركي بمطار القاهرة الدولي (شركة شحنة).</p>
+                    <p>• إدارة وتخليص بوالص الشحن الجوي والطرود البريدية.</p>
+                    <p>• التعامل الاحترافي مع منظومة "نافذة" الجمركية.</p>
+                </section>
+                <section>
+                    <h2><i class="fas fa-robot"></i> الذكاء الاصطناعي</h2>
+                    <div class="info-card">
+                        الذكاء الاصطناعي هو المحرك الجديد للجمارك؛ حيث يساعد في <b>توقع المخاطر</b> وتحليل صور الأشعة تلقائياً للكشف عن الممنوعات وتسريع الإفراج الجمركي بدقة هندسية.
+                    </div>
+                </section>
+            </div>
+
+            <div>
+                <section>
+                    <h2><i class="fas fa-code"></i> تصميم المواقع</h2>
+                    <div class="info-card">
+                        تصميم المواقع في مجال اللوجستيات يوفر "لوحات تتبع" (Tracking Dashboards) متطورة، مما يسمح بمراقبة حركة الشحنات حول العالم في الوقت الفعلي باستخدام <b>HTML5 & CSS3</b>.
+                    </div>
+                </section>
+                <section>
+                    <h2><i class="fas fa-graduation-cap"></i> البيانات الأكاديمية</h2>
+                    <p>• جامعة عين شمس.</p>
+                    <p>• كلية تكنولوجيا التعليم الرقمي.</p>
+                    <p>• الفرقة الثالثة - تخصص تكنولوجيا المعلومات.</p>
+                </section>
+            </div>
+        </div>
+
+        <footer>
+            &lt;PROUDLY_CODED_BY&gt; عزة محمد مصطفى &copy; 2026 &lt;/PROUDLY_CODED_BY&gt;
+        </footer>
+    </div>
+
+</body>
+</html>
